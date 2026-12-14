@@ -25,4 +25,23 @@ Kamasan Analytics adalah alat analisis teks kualitatif offline-first yang diranc
 - `kamasan_data.db`: Database riwayat (dibuat otomatis).
 
 ---
-*Dibangun untuk mendukung riset politik dan adat istiadat di Tanah Papua.*"# kamasan-analytics" 
+*Dibangun untuk mendukung riset politik dan adat istiadat di Tanah Papua.*
+
+---
+
+## Two Versions of Kamasan Analytics
+
+This repository contains the **Streamlit prototype** for offline-first text analysis (TF-IDF concept extraction, PMI concept network, local term dictionary, export to Word/HTML/Markdown).
+
+A **Django web version** is deployed for the Faculty of Law at Universitas Cenderawasih (FH Uncen) and approved by the Dean for university presentation. It adds journal templates (FH Uncen, Pena Justisia, IJMMU) and DeepSeek API summarization.
+
+Live demo (temporary Cloudflare Tunnel):  
+https://turbo-parking-late-premium.trycloudflare.com/masuk/
+
+### Screenshots
+
+<!-- Upload screenshots of the Django login and Studio Kamasan dashboard here -->
+
+## Siadik
+
+Siadik is a separate educational administrative system for schools in Papua, currently in development. It is not yet published in this repository.
