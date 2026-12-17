@@ -33,14 +33,24 @@ Kamasan Analytics adalah alat analisis teks kualitatif offline-first yang diranc
 
 This repository contains the **Streamlit prototype** for offline-first text analysis (TF-IDF concept extraction, PMI concept network, local term dictionary, export to Word/HTML/Markdown).
 
-A **Django web version** is deployed for the Faculty of Law at Universitas Cenderawasih (FH Uncen) and approved by the Dean for university presentation. It adds journal templates (FH Uncen, Pena Justisia, IJMMU) and DeepSeek API summarization.
+A **Django web version** is deployed for the Faculty of Law at Universitas Cenderawasih (FH Uncen) and approved by the Dean for university presentation. It adds journal templates (FH Uncen, Pena Justisia, IJMMU), DeepSeek API summarization, a local Biak dictionary module, and document translation (Word/PDF).
 
 Live demo (temporary Cloudflare Tunnel):  
-https://turbo-parking-late-premium.trycloudflare.com/masuk/
+https://senate-seattle-investment-advisory.trycloudflare.com/masuk/
 
-### Screenshots
+> Note: This is a temporary Cloudflare Quick Tunnel link and changes whenever the server restarts. For the latest link, contact the project owner. The Django version is also available locally at `127.0.0.1:8001`.
 
-<!-- Upload screenshots of the Django login and Studio Kamasan dashboard here -->
+### Features in the Django Version
+- **MATA KAMASAN** — local AI chat grounded in 10 FH Uncen constitutional documents, with two simple modes: **AI Lokal** (offline) and **AI Online** (DeepSeek).
+- **Kamus Biak** — initial seed dictionary (Bahasa Biak → Indonesia/English/Belanda/China/Jepang), with daily/formal categories.
+- **Terjemah Dokumen** — upload Word/PDF, translate between Biak and Indonesian/English/Belanda/China/Jepang, download as Word/PDF/TXT.
+- **Template Jurnal** — FH Uncen, Pena Justisia, IJMMU.
+- **Paket Submission** — cover letter, title page, response to reviewers.
+
+### Known Limitations
+- Kamus Biak masih berupa seed awal (puluhan entri); terjemahan ke/dari Biak masih terbatas pada isi kamus.
+- Terjemahan otomatis perlu ditinjau ulang untuk istilah hukum/adat sebelum digunakan resmi.
+- Link demo memakai Cloudflare Quick Tunnel, sehingga berubah saat server restart.
 
 ## Siadik
 
